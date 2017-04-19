@@ -1,7 +1,7 @@
 Welcome to the RemoteX wiki!
 
 ### About RemoteX
-[[links|internal-ref]] 
+[[README|https://github.com/ooclab/remotex]] 
 
 ### Discussion on RemoteX
 [[links |internal-ref]] 
@@ -14,4 +14,3 @@ Welcome to the RemoteX wiki!
 
 ### Discussion on Spider
 [[links |internal-ref]] 
-
