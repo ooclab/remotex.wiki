@@ -3,14 +3,15 @@ Welcome to the RemoteX wiki!
 ### About RemoteX
 [[links|internal-ref]] 
 
-### Frontend Documents
+### Discussion on RemoteX
 [[links |internal-ref]] 
 
-### Backend Documents
+### Discussion on Frontend
 [[links |internal-ref]] 
 
-### Spider Documents
+### Discussion on Backend
 [[links |internal-ref]] 
 
-### FAQ
+### Discussion on Spider
 [[links |internal-ref]] 
+
