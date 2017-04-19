@@ -1,16 +1,16 @@
 Welcome to the RemoteX wiki!
 
-### About RemoteX
+### 关于 RemoteX
 [[README|https://github.com/ooclab/remotex]] 
 
-### Discussion on RemoteX
+### 相关讨论
 [[links |internal-ref]] 
 
-### Discussion on Frontend
+### 前端文档
 [[links |internal-ref]] 
 
-### Discussion on Backend
+### 后端文档
 [[links |internal-ref]] 
 
-### Discussion on Spider
+### 爬虫文档
 [[links |internal-ref]] 
