@@ -10,7 +10,7 @@ Welcome to the RemoteX wiki!
 [[links |internal-ref]] 
 
 ### 后端文档
-[[links |internal-ref]] 
+[[数据库表结构 |数据库表结构]] 
 
 ### 爬虫文档
 [[links |internal-ref]] 
